@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Permite compartir archivos de /sdcard/Download/ET_debug/ -->
+    <external-path name="et_downloads" path="Download/ET_debug/" />
+</paths>
